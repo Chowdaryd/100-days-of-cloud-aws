@@ -1,0 +1,13 @@
+# Never commit private keys
+*.pem
+*.ppk
+*.key
+
+# AWS credentials
+.aws/
+credentials
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
